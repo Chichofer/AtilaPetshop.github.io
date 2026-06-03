@@ -1,0 +1,89 @@
+/* --- ESTILOS GENERALES DE MEJORA --- */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fcfcfc;
+}
+
+/* Transición suave para los enlaces del menú y botones */
+button, a {
+    transition: all 0.3s ease;
+}
+
+/* --- BOTONES DEL NAVBAR --- */
+.btn-nav {
+    background-color: #003399;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-nav:hover {
+    background-color: white;
+    color: #003399;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+}
+
+/* --- BOTÓN DE PROMOCIONES (BANNER) --- */
+.btn-promo {
+    background-color: orange;
+    color: #003399;
+    border: 2px solid white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-promo:hover {
+    background-color: white;
+    color: #0055ff;
+    transform: scale(1.05);
+}
+
+/* --- TARJETAS DE PRODUCTOS --- */
+.producto-card {
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* Ajuste de imágenes de producto */
+.producto-card img {
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Botón Añadir al Carrito */
+.btn-agregar {
+    background-color: orange;
+    color: #003399;
+    border: none;
+    padding: 10px 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 80%;
+}
+
+.btn-agregar:hover {
+    background-color: #003399;
+    color: white;
+}
+
+/* --- DETALLES EXTRA --- */
+.img-banner {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
